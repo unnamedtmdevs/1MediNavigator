@@ -9,6 +9,12 @@ import SwiftUI
 
 @main
 struct _Medi_NavigatorApp: App {
+    
+    init() {
+        // Инициализируем AppsFlyer при запуске приложения
+        _ = AppsFlyerManager.shared
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
